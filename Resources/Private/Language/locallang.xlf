@@ -1,14 +1,23 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<xliff version="1.0">
-    <file source-language="en" datatype="plaintext" original="messages" date="2012-09-13T15:40:13Z" product-name="ameos_mailredirect">
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" datatype="plaintext" original="EXT:ameos_mailredirect/Resources/Private/Language/locallang.xlf" date="2026-12-01T00:00:00Z" product-name="ameos_mailredirect">
         <header/>
         <body>
-            <trans-unit id="settings.activate" xml:space="preserve"><source>Activate mail redirection</source></trans-unit>
-            <trans-unit id="settings.recipient" xml:space="preserve"><source>Recipient</source></trans-unit>
-            <trans-unit id="settings.subject_prefix" xml:space="preserve"><source>Subject prefix</source></trans-unit>
-
-            <trans-unit id="settings.copy.activate" xml:space="preserve"><source>Activate hidden mail copy</source></trans-unit>
-            <trans-unit id="settings.copy.recipient" xml:space="preserve"><source>Hidden copy recipient</source></trans-unit>
+            <trans-unit id="settings.activate" resname="settings.activate">
+                <source>Activate mail redirection</source>
+            </trans-unit>
+            <trans-unit id="settings.recipient" resname="settings.recipient">
+                <source>Recipients (separated by ";")</source>
+            </trans-unit>
+            <trans-unit id="settings.subject_prefix" resname="settings.subject_prefix">
+                <source>Subject prefix</source>
+            </trans-unit>
+            <trans-unit id="settings.copy.activate" resname="settings.copy.activate">
+                <source>Activate mail copy (Cc) redirection</source>
+            </trans-unit>
+            <trans-unit id="settings.copy.recipient" resname="settings.copy.recipient">
+                <source>Copy (Cc) recipients (separated by ";")</source>
+            </trans-unit>
         </body>
     </file>
 </xliff>

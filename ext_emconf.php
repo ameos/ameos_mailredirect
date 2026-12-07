@@ -1,31 +1,25 @@
 <?php
 
+declare(strict_types=1);
+
+/** @var array<string, array<string, mixed>> $EM_CONF */
 $EM_CONF['ameos_mailredirect'] = [
-    'title'            => 'Mail redirect for debug',
-    'description'      => 'This extension redirect all mail send with TYPO3 API to a debug address for developpement period.',
-    'category'         => 'misc',
-    'author'           => 'Ameos Team',
-    'author_email'     => 'typo3dev@ameos.com',
-    'shy'              => '',
-    'dependencies'     => '',
-    'conflicts'        => '',
-    'priority'         => '',
-    'module'           => '',
-    'state'            => 'stable',
-    'internal'         => '',
-    'uploadfolder'     => 0,
-    'createDirs'       => '',
-    'modify_tables'    => '',
-    'clearCacheOnLoad' => 0,
-    'lockType'         => '',
-    'author_company'   => 'Ameos',
-    'version'          => '3.2.1',
-    'constraints'      => [
-        'depends'      => [
-            'typo3' => '12.4.0-13.4.99',
-            'php'   => '8.0.0-8.3.99'
+    'title' => 'Mail redirect for debug',
+    'description' => 'This extension redirect all mail send with TYPO3 API to a debug address for developpement period.',
+    'category' => 'misc',
+    'version' => '4.0.0',
+    'state' => 'stable',
+    'author' => 'Ameos Team',
+    'author_email' => 'typo3dev@ameos.com',
+    'author_company' => 'Ameos',
+    'constraints' => [
+        'depends' => [
+            'typo3' => '14.3.0-14.3.99',
+            'php' => '8.4.0-8.5.99',
         ],
         'conflicts' => [],
-        'suggests'  => [],
+        'suggests' => [
+            'luxletter' => '',
+        ],
     ],
 ];

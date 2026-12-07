@@ -3,16 +3,12 @@
     "description": "This extension redirect all mail send with TYPO3 API to a debug address for developpement period.",
     "type": "typo3-cms-extension",
     "homepage": "https://github.com/ameos/ameos_mailredirect",
-    "require": {
-        "typo3/cms-core": "^12 | ^13",
-        "php": ">=8.0.0"
-    },
+    "license": "GPL-3.0-or-later",
     "keywords": [
         "TYPO3",
         "CMS",
         "Mail"
     ],
-    "license": "GPL-3.0-or-later",
     "authors": [
         {
             "name": "Ameos Team",
@@ -20,6 +16,13 @@
             "homepage": "http://www.ameos.com/"
         }
     ],
+    "require": {
+        "php": "^8.4",
+        "typo3/cms-core": "^14.3"
+    },
+    "suggest": {
+        "in2code/luxletter": "Newsletters sent by Luxletter are redirected too"
+    },
     "extra": {
         "typo3/cms": {
             "extension-key": "ameos_mailredirect"
@@ -28,6 +31,11 @@
     "autoload": {
         "psr-4": {
             "Ameos\\AmeosMailredirect\\": "Classes"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Ameos\\AmeosMailredirect\\Tests\\": "Tests"
         }
     }
 }
